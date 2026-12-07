@@ -18,6 +18,12 @@ Get the latest **`MeteorRX-x.y.z-win64.zip`** from the [**Releases**](../../rele
 anywhere, and run **`MeteorRX.exe`**. Nothing is installed into Windows. See the
 [**User Guide**](docs/USER_GUIDE.md) to get going in five minutes.
 
+**Antivirus warning at installation** : false positive. 
+MeteorRX is compiled to a native Windows program with Nuitka and is not code-signed (a signing certificate is costly for a free amateur-radio tool). 
+Some antivirus engines and Windows SmartScreen flag unsigned compiled programs by heuristics, not because they found anything harmful. 
+To be sure your copy is genuine, check the zip against its .sha256 file from the GitHub Release (PowerShell: Get-FileHash xxxx.zip). 
+Please report a false positive to your antivirus vendor; it helps every user.
+
 ## What it does
 
 - Receives Meteor-M LRPT with an **RTL-SDR**, **SDRplay RSP** (any model), **HackRF One**,
